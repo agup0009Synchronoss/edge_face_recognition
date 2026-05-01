@@ -1,0 +1,47 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Original dataset (never commit raw user images)
+data_original/
+data/
+datasets/
+
+# Pipeline outputs / artifacts
+outputs/
+runs/
+logs/
+*.npy
+*.npz
+*.onnx
+*.pt
+*.pth
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Env files
+.env
+.env.*
+
+generic_data_science_pipeline_instructions.md
